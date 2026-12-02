@@ -1,0 +1,151 @@
+import { getTrashContainers } from "../services/containerService";
+import { useState, useEffect } from "react";
+
+export default function InfoPanel({ filter, onClose, className = "" }) {
+  const [containers, setContainers] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+
+  useEffect(() => {
+    const fetchContainers = async () => {
+      try {
+        const data = await getTrashContainers();
+        setContainers(data || []);
+      } catch {
+        setError("No se han podido cargar los depositos...");
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchContainers();
+  }, []);
+
+  const containersCount = containers.filter(
+    (container) => container.deposit_T === "C",
+  );
+
+  const truckCount = containers.filter(
+    (container) => container.deposit_T === "T",
+  );
+
+  const verifiedContainer = containersCount.filter(
+    (container) => container.is_verified === true,
+  );
+  const verifiedTruck = truckCount.filter(
+    (container) => container.is_verified === true,
+  );
+
+  const panelConfig = {
+    camiones: {
+      title: "Sitios de recolección",
+      icon: "🚛",
+      color: "from-amber-500 to-orange-600",
+      description: "Información sobre los sitios de recolección identificados.",
+      informacion:
+        "Los sitios de recolección estan pensados para el deposito de residuos recogido por tricicleros por lo que hacer uso de estos sitios puede generar un costo.",
+      registrados: truckCount.length,
+      verificados: verifiedTruck.length,
+    },
+    contenedores: {
+      title: "Contenedores de Basura",
+      icon: "🗑️",
+      color: "from-emerald-500 to-green-600",
+      description:
+        "Información sobre las ubicaciones con contenedores de recolección disponibles.",
+      informacion:
+        "Los contenedores de basura unicamente pueden ser utilizados para depositar residuos domesticos, evita sanciones depositando otro tipo de residuos, asi como esta prohibido el sacar el contenido de estos para otros fines.",
+      registrados: containersCount.length,
+      verificados: verifiedContainer.length,
+    },
+    rutas: {
+      title: "Rutas de recoleccion",
+      icon: "🚛",
+      color: "from-amber-500 to-orange-600",
+      description:
+        "Información sobre los horarios de recolección en tu colonia.",
+      informacion: "Proximamente",
+      registrados: "--",
+      verificados: "--",
+    },
+  };
+
+  const config = panelConfig[filter];
+
+  if (!config) return null;
+
+  return (
+    <div
+      className={`flex h-full min-h-0 flex-col overflow-hidden rounded-xl border border-emerald-200 bg-white shadow-lg ${className}`}
+    >
+      <div
+        className={`bg-gradient-to-r ${config.color} px-4 py-2.5 sm:px-6 sm:py-4 flex items-center justify-between`}
+      >
+        <div className="flex items-center gap-3">
+          <span className="text-xl sm:text-2xl">{config.icon}</span>
+          <h2 className="text-white font-semibold text-base sm:text-lg">
+            {config.title}
+          </h2>
+        </div>
+        <button
+          onClick={onClose}
+          className="-my-1 -mr-1 flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full text-white transition-colors hover:bg-white/20"
+          aria-label="Cerrar panel"
+        >
+          <svg
+            className="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth={2}
+              d="M6 18L18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <div className="flex-1 min-h-0 overflow-y-auto p-3 sm:p-6">
+        <div className="space-y-2 sm:space-y-4">
+          <p className="text-gray-600 text-xs sm:text-sm leading-snug sm:leading-relaxed">
+            {config.description}
+          </p>
+
+          <div className="border-t border-gray-200 pt-2.5 sm:pt-4">
+            <h3 className="font-medium text-gray-800 text-sm sm:text-base mb-1.5 sm:mb-3">
+              Información General
+            </h3>
+            <div className="space-y-2 text-xs sm:text-sm text-gray-600">
+              <div className="flex justify-between">
+                <span>Total registrados:</span>
+                <span className="font-medium text-gray-800">
+                  {config.registrados}
+                </span>
+              </div>
+              <div className="flex justify-between">
+                <span>Verificados:</span>
+                <span className="font-medium text-gray-800">
+                  {config.verificados}
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div className="border-t border-gray-200 pt-2.5 sm:pt-4">
+            <h3 className="font-medium text-gray-800 text-sm sm:text-base mb-2">
+              Detalles
+            </h3>
+            <div className="bg-gray-50 rounded-lg p-2.5 sm:p-4 text-center">
+              <p className="text-gray-500 text-xs sm:text-sm">
+                {config.informacion}
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

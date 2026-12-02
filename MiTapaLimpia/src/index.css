@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+}
+
+.leaflet-container.leaflet-touch .leaflet-bar a {
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+}
+
+.leaflet-popup.container-popup .leaflet-popup-content-wrapper {
+  border: 1px solid #d1fae5;
+  border-radius: 16px;
+  padding: 0;
+  box-shadow:
+    0 12px 30px -10px rgba(6, 78, 59, 0.35),
+    0 4px 12px -6px rgba(0, 0, 0, 0.15);
+}
+
+.leaflet-popup.container-popup .leaflet-popup-content {
+  margin: 0;
+  width: auto !important;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.leaflet-popup.container-popup .leaflet-popup-content p {
+  margin: 0;
+}
+
+.leaflet-popup.container-popup .leaflet-popup-tip {
+  box-shadow: 0 4px 12px rgba(6, 78, 59, 0.18);
+}
+
+.leaflet-container .leaflet-popup.container-popup a.leaflet-popup-close-button {
+  top: 6px;
+  right: 6px;
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  color: #9ca3af;
+  font: 18px/32px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+.leaflet-container
+  .leaflet-popup.container-popup
+  a.leaflet-popup-close-button::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 9999px;
+}
+
+.leaflet-container
+  .leaflet-popup.container-popup
+  a.leaflet-popup-close-button:hover,
+.leaflet-container
+  .leaflet-popup.container-popup
+  a.leaflet-popup-close-button:focus {
+  background-color: #f3f4f6;
+  color: #4b5563;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
