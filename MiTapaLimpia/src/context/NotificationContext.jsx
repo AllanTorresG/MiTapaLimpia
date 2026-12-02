@@ -1,18 +1,17 @@
-import { createContext, useContext, useState } from "react";
+import { useCallback, useState } from "react";
 import Notification from "../components/Notification";
-
-const NotificationContext = createContext();
+import NotificationContext from "./notificationStore";
 
 export const NotificationProvider = ({ children }) => {
   const [notification, setNotification] = useState(null);
 
-  const notify = (type, message) => {
+  const notify = useCallback((type, message) => {
     setNotification({ type, message });
-  };
+  }, []);
 
-  const dismiss = () => {
+  const dismiss = useCallback(() => {
     setNotification(null);
-  };
+  }, []);
 
   return (
     <NotificationContext.Provider value={{ notify }}>
@@ -29,14 +28,4 @@ export const NotificationProvider = ({ children }) => {
       )}
     </NotificationContext.Provider>
   );
-};
-
-export const useNotification = () => {
-  const context = useContext(NotificationContext);
-
-  if (!context) {
-    throw new Error("useNotification must be used within NotificationProvider");
-  }
-
-  return context;
 };

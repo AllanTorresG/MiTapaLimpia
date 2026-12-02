@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { createTrashContainer } from "../services/containerService";
-import { useNotification } from "../context/NotificationContext";
+import { useNotification } from "../context/notificationStore";
 
 export default function AddLocationModal({
   isOpen,

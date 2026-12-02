@@ -9,9 +9,12 @@ export default function MapController({
 }) {
   const map = useMap();
   const lastLocateUserTrigger = useRef(locateUserTrigger);
+  const lastCenter = useRef(center);
+  const initialUserLocation = useRef(userLocation);
+  const hasFollowedInitialLocation = useRef(false);
 
   useEffect(() => {
-    // [MiTapaLimpia] Locate-me button: reuse the initial-load fly-to-user logic.
+    // [MiTapaLimpia] Locate-me button: always fly to the latest user location.
     if (locateUserTrigger !== lastLocateUserTrigger.current) {
       lastLocateUserTrigger.current = locateUserTrigger;
 
@@ -26,10 +29,23 @@ export default function MapController({
     }
 
     if (center && Array.isArray(center) && center.length === 2) {
-      map.flyTo(center, zoom || 16, {
-        duration: 1,
-      });
-    } else if (userLocation) {
+      if (center !== lastCenter.current) {
+        lastCenter.current = center;
+        map.flyTo(center, zoom || 16, {
+          duration: 1,
+        });
+      }
+      return;
+    }
+
+    // [MiTapaLimpia] Follow the user only on the first GPS fix, not on every update.
+    if (
+      userLocation &&
+      !hasFollowedInitialLocation.current &&
+      userLocation !== initialUserLocation.current
+    ) {
+      hasFollowedInitialLocation.current = true;
+
       map.flyTo([userLocation.latitude, userLocation.longitude], zoom || 17, {
         duration: 1,
       });

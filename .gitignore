@@ -11,6 +11,7 @@ venv/
 *.sqlite3
 .env
 *.log
+.cache/
 
 # IDE
 .vscode/
