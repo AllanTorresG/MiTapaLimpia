@@ -1,13 +1,15 @@
 from rest_framework import generics, status
-from rest_framework.decorators import api_view
+from rest_framework.decorators import api_view, throttle_classes
 from rest_framework.response import Response
 from .models import TrashDeposits, Neighbourhoods, ContainerVerification, ContainerReport
 from .serializers import TrashDepositsSerializer, NeighbourhoodsSerializer
+from .throttles import CreateDepositThrottle
 from geopy.distance import geodesic
 from django.db import IntegrityError, transaction
 
 
 @api_view(['GET', 'POST'])
+@throttle_classes([CreateDepositThrottle])
 def TrashDepositView(request):
 
     if request.method == 'GET':

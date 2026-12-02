@@ -143,3 +143,17 @@ CORS_ALLOWED_ORIGINS = [
     "http://100.106.133.33:5173",
     "https://desktop-6k514m0.taild1e3b6.ts.net:10000",
 ]
+
+REST_FRAMEWORK = {
+    "DEFAULT_THROTTLE_RATES": {
+        "create_deposit": "10/hour",
+    },
+    "NUM_PROXIES": 1,
+}
+
+CACHES = {
+    "default": {
+        "BACKEND": "django.core.cache.backends.filebased.FileBasedCache",
+        "LOCATION": BASE_DIR / ".cache",
+    }
+}

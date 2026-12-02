@@ -1,5 +1,5 @@
 import "./App.css";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import Map from "./components/Map.jsx";
 import FilterButtons from "./components/FilterButtons.jsx";
 import InfoPanel from "./components/InfoPanel.jsx";
@@ -14,7 +14,13 @@ import {
   getNearbyContainers,
   getTrashContainers,
 } from "./services/containerService";
-import { useNotification } from "./context/NotificationContext.jsx";
+import { useNotification } from "./context/notificationStore.js";
+import { shouldRefreshNearby } from "./utils/geo.js";
+
+const DEFAULT_LOCATION = {
+  latitude: 14.906464,
+  longitude: -92.263425,
+};
 
 function App() {
   const [selectedFilter, setSelectedFilter] = useState(null);
@@ -34,37 +40,58 @@ function App() {
   const [extraCount, setExtraCount] = useState(0);
   const [mapView, setMapView] = useState(null);
   const [locateUserTrigger, setLocateUserTrigger] = useState(0);
-  const [location, setLocation] = useState({
-    latitude: 14.906464,
-    longitude: -92.263425,
-  });
-  const [error, setError] = useState(null);
+  const [location, setLocation] = useState(DEFAULT_LOCATION);
+  const [nearbyLocation, setNearbyLocation] = useState(DEFAULT_LOCATION);
+  const lastNearbyRefreshRef = useRef(null);
+  const locationErrorNotifiedRef = useRef(false);
 
   const { notify } = useNotification();
 
   useEffect(() => {
+    if (!navigator.geolocation) {
+      notify(
+        "error",
+        "La geolocalización no está disponible en este dispositivo",
+      );
+      return;
+    }
+
     const options = {
       enableHighAccuracy: true,
-      timeout: 5000,
-      maximumAge: 0,
+      timeout: 15000,
+      maximumAge: 10000,
     };
 
     const handleSuccess = (position) => {
-      setLocation({
+      const nextLocation = {
         latitude: position.coords.latitude,
         longitude: position.coords.longitude,
-      });
+      };
+
+      setLocation(nextLocation);
+
+      if (shouldRefreshNearby(lastNearbyRefreshRef.current, nextLocation)) {
+        lastNearbyRefreshRef.current = nextLocation;
+        setNearbyLocation(nextLocation);
+      }
     };
 
     const handleError = () => {
+      if (locationErrorNotifiedRef.current) {
+        return;
+      }
+
+      locationErrorNotifiedRef.current = true;
       notify("error", "Usuario no proporciono ubicación");
     };
 
-    navigator.geolocation.getCurrentPosition(
+    const watchId = navigator.geolocation.watchPosition(
       handleSuccess,
       handleError,
       options,
     );
+
+    return () => navigator.geolocation.clearWatch(watchId);
   }, [notify]);
 
   useEffect(() => {
@@ -84,7 +111,7 @@ function App() {
   useEffect(() => {
     const fetchNearbyContainers = async () => {
       try {
-        const response = await getNearbyContainers(location);
+        const response = await getNearbyContainers(nearbyLocation);
 
         const data = await response.json();
 
@@ -94,10 +121,10 @@ function App() {
         setNearbyContainers([]);
       }
     };
-    if (location) {
+    if (nearbyLocation) {
       fetchNearbyContainers();
     }
-  }, [location, notify, containersRefresh]);
+  }, [nearbyLocation, notify, containersRefresh]);
 
   const nearbyIds = new Set(
     nearbyContainers.map((container) => String(container.id)),
@@ -105,10 +132,6 @@ function App() {
   const extraContainers = containers.filter(
     (container) => !nearbyIds.has(String(container.id)),
   );
-
-  if (error) {
-    notify("error", error.message);
-  }
 
   const handleCloseDisclaimer = () => {
     setShowDisclaimer(false);
