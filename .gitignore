@@ -12,6 +12,9 @@ venv/
 .env
 *.log
 .cache/
+.env
+.env.*
+!.env.example
 
 # IDE
 .vscode/
