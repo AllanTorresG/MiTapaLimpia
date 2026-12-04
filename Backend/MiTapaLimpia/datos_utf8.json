@@ -1,0 +1,2423 @@
+[
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 1,
+  "fields": {
+    "latitude": "14.904982",
+    "longitude": "-92.263090",
+    "title": "Bicentenario",
+    "status": true,
+    "deposit_T": "C",
+    "description": "2da oriente esquina 1ra sur",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-30T21:41:50.934Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 2,
+  "fields": {
+    "latitude": "14.904270",
+    "longitude": "-92.262263",
+    "title": "3ra sur Centro",
+    "status": true,
+    "deposit_T": "C",
+    "description": "3ra sur entre 2da y 4ta privada oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-30T21:42:53.335Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 3,
+  "fields": {
+    "latitude": "14.896886",
+    "longitude": "-92.262822",
+    "title": "7A SUR",
+    "status": true,
+    "deposit_T": "C",
+    "description": "7a sur entre 12 y 14 privada oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-30T21:55:46.198Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 4,
+  "fields": {
+    "latitude": "14.891228",
+    "longitude": "-92.247844",
+    "title": "Seminarista",
+    "status": true,
+    "deposit_T": "T",
+    "description": "Calle Seminario Menor",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T01:32:24.664Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 5,
+  "fields": {
+    "latitude": "14.898519",
+    "longitude": "-92.269579",
+    "title": "Plaza Kafeto",
+    "status": true,
+    "deposit_T": "C",
+    "description": "Segunda sur, atras de Kafeto",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T01:33:47.296Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 6,
+  "fields": {
+    "latitude": "14.893340",
+    "longitude": "-92.244838",
+    "title": "Quinta San Antonio",
+    "status": true,
+    "deposit_T": "T",
+    "description": "Calzada Quinta San Antonio",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:21:34.363Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 7,
+  "fields": {
+    "latitude": "14.882275",
+    "longitude": "-92.305189",
+    "title": "Libramiento Sur Poniente",
+    "status": true,
+    "deposit_T": "T",
+    "description": "Avenida independencia, esquina libramiento sur",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:23:38.525Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 8,
+  "fields": {
+    "latitude": "14.855231",
+    "longitude": "-92.256723",
+    "title": "Libramiento Sur Oriente",
+    "status": true,
+    "deposit_T": "T",
+    "description": "Av. La Joya prolongación entroque Libramiento sur",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:25:06.687Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 9,
+  "fields": {
+    "latitude": "14.871518",
+    "longitude": "-92.288249",
+    "title": "Sam's",
+    "status": true,
+    "deposit_T": "C",
+    "description": "4ta sur prolongación, frente a Sam's",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:26:05.344Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 10,
+  "fields": {
+    "latitude": "14.902649",
+    "longitude": "-92.260191",
+    "title": "7a Sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "7a sur esquina 2da privada oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:27:48.430Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 11,
+  "fields": {
+    "latitude": "14.900577",
+    "longitude": "-92.261129",
+    "title": "7a Sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "7a sur esquina 6ta oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:28:35.547Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 12,
+  "fields": {
+    "latitude": "14.899903",
+    "longitude": "-92.261435",
+    "title": "7a Sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "7a sur esquina 6ta privada oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:29:11.131Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 13,
+  "fields": {
+    "latitude": "14.897921",
+    "longitude": "-92.262305",
+    "title": "7a Sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "7a sur esquina 10 oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:29:56.062Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 14,
+  "fields": {
+    "latitude": "14.896385",
+    "longitude": "-92.263010",
+    "title": "7a Sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "7a sur esquina 14a oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:30:31.498Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 15,
+  "fields": {
+    "latitude": "14.895136",
+    "longitude": "-92.263527",
+    "title": "7a Sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "7a sur esquina calle 18 ote",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:31:17.630Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 16,
+  "fields": {
+    "latitude": "14.894128",
+    "longitude": "-92.264010",
+    "title": "7a Sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "7a sur esquina calle 20 oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:31:58.149Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 17,
+  "fields": {
+    "latitude": "14.892591",
+    "longitude": "-92.264335",
+    "title": "7a Sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "7 Sur antes de reloj floral",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:32:45.455Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 18,
+  "fields": {
+    "latitude": "14.891936",
+    "longitude": "-92.264381",
+    "title": "7a Sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "7a Sur antes de reloj floral",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:33:13.017Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 19,
+  "fields": {
+    "latitude": "14.896816",
+    "longitude": "-92.261350",
+    "title": "Parque 16 de septiembre",
+    "status": true,
+    "deposit_T": "C",
+    "description": "Diagonal niños heroes con 9na sur",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:35:20.791Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 20,
+  "fields": {
+    "latitude": "14.908347",
+    "longitude": "-92.258554",
+    "title": "7a Oreinte",
+    "status": true,
+    "deposit_T": "C",
+    "description": "Calle 7a oriente esquina 5ta norte",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:36:33.036Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 21,
+  "fields": {
+    "latitude": "14.896767",
+    "longitude": "-92.272811",
+    "title": "6ta av sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "6ta avenida sur esquina 24a pte",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:38:17.054Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 22,
+  "fields": {
+    "latitude": "14.900011",
+    "longitude": "-92.274607",
+    "title": "Akishino",
+    "status": true,
+    "deposit_T": "C",
+    "description": "12 sur (Akishino) esquina 20 Pte",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:39:06.723Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 23,
+  "fields": {
+    "latitude": "14.893664",
+    "longitude": "-92.262849",
+    "title": "20 ote",
+    "status": true,
+    "deposit_T": "C",
+    "description": "20 oriente esquina 9a sur",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-10-31T04:40:53.961Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 66,
+  "fields": {
+    "latitude": "14.905966",
+    "longitude": "-92.262465",
+    "title": "Ticketflight",
+    "status": true,
+    "deposit_T": "C",
+    "description": "1ra norte esquina con central oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T00:03:35.784Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 67,
+  "fields": {
+    "latitude": "14.910129",
+    "longitude": "-92.260711",
+    "title": "1ra norte",
+    "status": true,
+    "deposit_T": "C",
+    "description": "1ra norte entre 7a y 9a oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T00:04:25.948Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 68,
+  "fields": {
+    "latitude": "14.902092",
+    "longitude": "-92.263525",
+    "title": "3ra sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "3ra sur entre 6ta y 4ta oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T00:10:37.488Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 69,
+  "fields": {
+    "latitude": "14.898167",
+    "longitude": "-92.271919",
+    "title": "6ta sur Gasolinera",
+    "status": true,
+    "deposit_T": "C",
+    "description": "6ta sur entre 20 y 22 poniente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T00:16:47.910Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 70,
+  "fields": {
+    "latitude": "14.909447",
+    "longitude": "-92.268197",
+    "title": "Palacio de los Zopilotes",
+    "status": true,
+    "deposit_T": "C",
+    "description": "14 sur esquina central poniente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T21:09:05.395Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 71,
+  "fields": {
+    "latitude": "14.907206",
+    "longitude": "-92.264210",
+    "title": "2da norte",
+    "status": true,
+    "deposit_T": "C",
+    "description": "2da norte casi esquina central poniente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T21:16:30.645Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 72,
+  "fields": {
+    "latitude": "14.909577",
+    "longitude": "-92.262470",
+    "title": "2da norte y 5ta",
+    "status": true,
+    "deposit_T": "C",
+    "description": "5ta poniente casi esquina con 2da norte",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T21:20:31.197Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 73,
+  "fields": {
+    "latitude": "14.908654",
+    "longitude": "-92.266972",
+    "title": "10a sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "10a sur esquina central poniente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T21:29:23.065Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 74,
+  "fields": {
+    "latitude": "14.905127",
+    "longitude": "-92.269315",
+    "title": "10 sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "10 sur esquina 6ta poniente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T21:34:50.635Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 75,
+  "fields": {
+    "latitude": "14.908146",
+    "longitude": "-92.259968",
+    "title": "La ceiba",
+    "status": true,
+    "deposit_T": "C",
+    "description": "5ta oriente esquina 3ra norte",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T23:24:06.373Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 76,
+  "fields": {
+    "latitude": "14.888494",
+    "longitude": "-92.265504",
+    "title": "Parque bicentenario par vial",
+    "status": true,
+    "deposit_T": "C",
+    "description": "7a sur,",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T23:25:25.335Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 77,
+  "fields": {
+    "latitude": "14.900482",
+    "longitude": "-92.259916",
+    "title": "Auditorio cordoba",
+    "status": true,
+    "deposit_T": "C",
+    "description": "9na sur frente al auditorio",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T23:36:15.342Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 78,
+  "fields": {
+    "latitude": "14.901957",
+    "longitude": "-92.259244",
+    "title": "Auditorio baseball",
+    "status": true,
+    "deposit_T": "C",
+    "description": "9na sur frente a la entrada baseball",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T23:36:46.862Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 79,
+  "fields": {
+    "latitude": "14.903076",
+    "longitude": "-92.258702",
+    "title": "Similares 9a sur",
+    "status": true,
+    "deposit_T": "C",
+    "description": "9na sur entre central y 2da oriente",
+    "is_verified": true,
+    "is_active": true,
+    "created_at": "2026-12-01T23:37:40.864Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 81,
+  "fields": {
+    "latitude": "14.908216",
+    "longitude": "-92.256135",
+    "title": "Centro de convivencias",
+    "status": true,
+    "deposit_T": "C",
+    "description": "9a norte casi esquina con 9a oriente",
+    "is_verified": false,
+    "is_active": true,
+    "created_at": "2026-12-02T03:36:20.564Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.trashdeposits",
+  "pk": 82,
+  "fields": {
+    "latitude": "14.903317",
+    "longitude": "-92.264321",
+    "title": "Piñatas",
+    "status": true,
+    "deposit_T": "C",
+    "description": "1ra sur esquina con 4ta oriente",
+    "is_verified": false,
+    "is_active": true,
+    "created_at": "2026-12-02T03:48:33.413Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.neighbourhoods",
+  "pk": 1,
+  "fields": {
+    "zip_code": "30705",
+    "neighbourhood": "16 de septiembre"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.neighbourhoods",
+  "pk": 2,
+  "fields": {
+    "zip_code": "30798",
+    "neighbourhood": "Solidaridad 2000"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerverification",
+  "pk": "328c93be-cac6-4c74-83b9-7259ff16282a",
+  "fields": {
+    "container": 69,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-01T22:02:17.209Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerverification",
+  "pk": "6b919470-4d69-4a45-8914-735164c8b128",
+  "fields": {
+    "container": 82,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-02T03:48:50.021Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerverification",
+  "pk": "a1ac5431-b7f5-4138-8c11-8d9201307d5e",
+  "fields": {
+    "container": 70,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-01T22:25:22.121Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerverification",
+  "pk": "a88e4d18-7c45-41b3-acdf-29fa36ed3896",
+  "fields": {
+    "container": 68,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-01T22:24:55.815Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerverification",
+  "pk": "c88277ee-9c94-49f5-be8b-b950890cd8d3",
+  "fields": {
+    "container": 74,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-01T22:25:06.535Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerverification",
+  "pk": "c9a5f3bc-2746-4963-bf83-69b0c3a7e6f3",
+  "fields": {
+    "container": 72,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-01T22:25:18.192Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerverification",
+  "pk": "fb788380-f37f-47e6-aec0-2aedfd83440f",
+  "fields": {
+    "container": 71,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-01T22:25:14.041Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerreport",
+  "pk": "3f367b91-efb1-4584-b963-079b4ff1cef9",
+  "fields": {
+    "container": 21,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-02T03:31:28.342Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerreport",
+  "pk": "6e1afc66-ca65-4a70-a742-054e0cce82c1",
+  "fields": {
+    "container": 7,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-02T02:43:22.058Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerreport",
+  "pk": "85736895-2ab2-45c1-bd00-f29e4d3580fa",
+  "fields": {
+    "container": 5,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-02T02:43:30.345Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerreport",
+  "pk": "9b64d2ad-bc0b-4e79-a6db-b098f80ea534",
+  "fields": {
+    "container": 69,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-02T02:25:11.515Z"
+  }
+},
+{
+  "model": "MiTapaLimpiaAPI.containerreport",
+  "pk": "be82568e-89b8-4601-8894-a3135c9405f7",
+  "fields": {
+    "container": 9,
+    "device_id": "38fcb51a-fe7b-472a-9e32-6342545c0fb4",
+    "created_at": "2026-12-02T03:31:22.072Z"
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$Ijx20kZyijkkOhwAggqluo$SnGASnMr70cmhWbZISfvw9GREZT1z7rpNw4Vr1O5j1o=",
+    "last_login": "2026-10-30T21:55:17.046Z",
+    "is_superuser": true,
+    "username": "Allan",
+    "first_name": "",
+    "last_name": "",
+    "email": "alan_torres88@hotmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-10-30T21:02:37.316Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$0iAmSLMb88JZv79zcKm6k3$Juc/3+sIhRMuibxucnGk2wli3jj8sKnCdFD94XpDiaM=",
+    "last_login": "2026-12-02T02:51:05.614Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "alan_torres88@hotmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-30T02:12:22.865Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "88xbo1sqgdgxjl8532rvdd5h6jo2qfyo",
+  "fields": {
+    "session_data": ".eJxVjLsOgzAMAP_FcxVBHJOEsTvfgGzHLbQVSDymqv9eITG0693p3tDzvg39vtrSjwVa8HD5ZcL6tOkQ5cHTfXY6T9syijsSd9rVdXOx1_Vs_wYDrwO0kLxRpSw1IVFdBcakUTGQWb41EjE0lmImrrygGGrIPkdJWFBDQxE-X8q5Nx0:1xXuai:28ZTyQ1v6tZNCn01-AYbyI2B-9eo8n9_R6-cTHekTB8",
+    "expire_date": "2026-12-14T06:10:20.865Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "em2gttegv5px9l7nwwmkbdluz2v742jv",
+  "fields": {
+    "session_data": ".eJxVjLsOgzAMAP_FcxVBHJOEsTvfgGzHLbQVSDymqv9eITG0693p3tDzvg39vtrSjwVa8HD5ZcL6tOkQ5cHTfXY6T9syijsSd9rVdXOx1_Vs_wYDrwO0kLxRpSw1IVFdBcakUTGQWb41EjE0lmImrrygGGrIPkdJWFBDQxE-X8q5Nx0:1xXqsk:yKrTzqvVYEyz1roYGBUKDsAOTA8ICXRg6zJdbRFyVa0",
+    "expire_date": "2026-12-14T02:12:42.588Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "g9zoz4ep0df33m47vp8z0m130kgielzs",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQAP9lz4a4wALt0Xu_oWEXkKopSR8n47-bJj3odWYybxjjvtVxX_MyTgl6QLj8Mo7yzPMh0iPO96akzdsysToSddpVDS3l1-1s_wY1rhV68InFaxeFSraCnWi0jhwVChzQ2hKxC44Soc_sixFv0HPIyEYTXwk-X-HgN3s:1xMtl4:jll3G_HAI0DuK0oBs2XB6_HOfhXXRtu7lOxknlR55VU",
+    "expire_date": "2026-11-13T21:03:30.493Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "ldfedm81qnkgk8zz9bfh86256f3jt2ka",
+  "fields": {
+    "session_data": ".eJxVjLsOgzAMAP_FcxVBHJOEsTvfgGzHLbQVSDymqv9eITG0693p3tDzvg39vtrSjwVa8HD5ZcL6tOkQ5cHTfXY6T9syijsSd9rVdXOx1_Vs_wYDrwO0kLxRpSw1IVFdBcakUTGQWb41EjE0lmImrrygGGrIPkdJWFBDQxE-X8q5Nx0:1xYaQz:iDAMirOymIyPfPXtMYnHAl3RSpKfn6obDgjVTfHqlgQ",
+    "expire_date": "2026-12-16T02:51:05.701Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "yfjal4dvv9j4ijwmbhlrstr40c2ixmu4",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQAP9lz4a4wALt0Xu_oWEXkKopSR8n47-bJj3odWYybxjjvtVxX_MyTgl6QLj8Mo7yzPMh0iPO96akzdsysToSddpVDS3l1-1s_wY1rhV68InFaxeFSraCnWi0jhwVChzQ2hKxC44Soc_sixFv0HPIyEYTXwk-X-HgN3s:1xMuZB:dAwn4IWV6F0bpJ4YLs7Keg6gO-2TYmONuRXRikCKzoM",
+    "expire_date": "2026-11-13T21:55:17.134Z"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-10-30T21:41:50.935Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "1",
+    "object_repr": "TrashDeposits object (1)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-10-30T21:42:53.336Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "2",
+    "object_repr": "TrashDeposits object (2)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-10-30T21:55:46.199Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "3",
+    "object_repr": "TrashDeposits object (3)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-10-31T01:32:24.665Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "4",
+    "object_repr": "TrashDeposits object (4)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-10-31T01:33:47.315Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "5",
+    "object_repr": "TrashDeposits object (5)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-10-31T04:13:03.591Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "4",
+    "object_repr": "TrashDeposits object (4)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is active\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-10-31T04:13:13.482Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "4",
+    "object_repr": "TrashDeposits object (4)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is active\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-10-31T04:16:25.558Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "4",
+    "object_repr": "TrashDeposits object (4)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Latitude\", \"Longitude\", \"Title\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-10-31T04:18:25.824Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "1",
+    "object_repr": "TrashDeposits object (1)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Latitude\", \"Longitude\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-10-31T04:21:34.364Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "6",
+    "object_repr": "TrashDeposits object (6)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-10-31T04:21:57.700Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "4",
+    "object_repr": "TrashDeposits object (4)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-10-31T04:22:04.116Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "4",
+    "object_repr": "TrashDeposits object (4)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2026-10-31T04:22:28.053Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "6",
+    "object_repr": "TrashDeposits object (6)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2026-10-31T04:23:38.526Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "7",
+    "object_repr": "TrashDeposits object (7)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 15,
+  "fields": {
+    "action_time": "2026-10-31T04:25:06.688Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "8",
+    "object_repr": "TrashDeposits object (8)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 16,
+  "fields": {
+    "action_time": "2026-10-31T04:26:05.344Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "9",
+    "object_repr": "TrashDeposits object (9)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 17,
+  "fields": {
+    "action_time": "2026-10-31T04:27:48.431Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "10",
+    "object_repr": "TrashDeposits object (10)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 18,
+  "fields": {
+    "action_time": "2026-10-31T04:28:35.547Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "11",
+    "object_repr": "TrashDeposits object (11)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 19,
+  "fields": {
+    "action_time": "2026-10-31T04:29:11.132Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "12",
+    "object_repr": "TrashDeposits object (12)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 20,
+  "fields": {
+    "action_time": "2026-10-31T04:29:13.764Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "12",
+    "object_repr": "TrashDeposits object (12)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 21,
+  "fields": {
+    "action_time": "2026-10-31T04:29:56.062Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "13",
+    "object_repr": "TrashDeposits object (13)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 22,
+  "fields": {
+    "action_time": "2026-10-31T04:30:31.499Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "14",
+    "object_repr": "TrashDeposits object (14)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 23,
+  "fields": {
+    "action_time": "2026-10-31T04:31:17.630Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "15",
+    "object_repr": "TrashDeposits object (15)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 24,
+  "fields": {
+    "action_time": "2026-10-31T04:31:58.150Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "16",
+    "object_repr": "TrashDeposits object (16)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 25,
+  "fields": {
+    "action_time": "2026-10-31T04:32:45.456Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "17",
+    "object_repr": "TrashDeposits object (17)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 26,
+  "fields": {
+    "action_time": "2026-10-31T04:33:13.018Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "18",
+    "object_repr": "TrashDeposits object (18)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 27,
+  "fields": {
+    "action_time": "2026-10-31T04:35:20.792Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "19",
+    "object_repr": "TrashDeposits object (19)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 28,
+  "fields": {
+    "action_time": "2026-10-31T04:36:33.037Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "20",
+    "object_repr": "TrashDeposits object (20)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 29,
+  "fields": {
+    "action_time": "2026-10-31T04:38:17.055Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "21",
+    "object_repr": "TrashDeposits object (21)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 30,
+  "fields": {
+    "action_time": "2026-10-31T04:39:06.724Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "22",
+    "object_repr": "TrashDeposits object (22)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 31,
+  "fields": {
+    "action_time": "2026-10-31T04:40:53.962Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "23",
+    "object_repr": "TrashDeposits object (23)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 32,
+  "fields": {
+    "action_time": "2026-11-01T06:16:54.493Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "neighbourhoods"
+    ],
+    "object_id": "1",
+    "object_repr": "Neighbourhoods object (1)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 33,
+  "fields": {
+    "action_time": "2026-11-01T06:24:09.215Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "neighbourhoods"
+    ],
+    "object_id": "2",
+    "object_repr": "Neighbourhoods object (2)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 34,
+  "fields": {
+    "action_time": "2026-11-02T04:51:29.602Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "24",
+    "object_repr": "TrashDeposits object (24)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 35,
+  "fields": {
+    "action_time": "2026-11-02T05:17:36.875Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "26",
+    "object_repr": "TrashDeposits object (26)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 36,
+  "fields": {
+    "action_time": "2026-11-02T05:17:41.961Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "25",
+    "object_repr": "TrashDeposits object (25)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 37,
+  "fields": {
+    "action_time": "2026-11-02T05:54:03.001Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "27",
+    "object_repr": "TrashDeposits object (27)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 38,
+  "fields": {
+    "action_time": "2026-11-02T05:54:07.047Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "28",
+    "object_repr": "TrashDeposits object (28)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 39,
+  "fields": {
+    "action_time": "2026-11-02T05:54:18.554Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "34",
+    "object_repr": "TrashDeposits object (34)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 40,
+  "fields": {
+    "action_time": "2026-11-02T05:54:18.554Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "33",
+    "object_repr": "TrashDeposits object (33)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 41,
+  "fields": {
+    "action_time": "2026-11-02T05:54:18.554Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "32",
+    "object_repr": "TrashDeposits object (32)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 42,
+  "fields": {
+    "action_time": "2026-11-02T05:54:18.554Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "31",
+    "object_repr": "TrashDeposits object (31)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 43,
+  "fields": {
+    "action_time": "2026-11-02T05:54:18.554Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "30",
+    "object_repr": "TrashDeposits object (30)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 44,
+  "fields": {
+    "action_time": "2026-11-02T05:54:18.554Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "29",
+    "object_repr": "TrashDeposits object (29)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 45,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "46",
+    "object_repr": "TrashDeposits object (46)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 46,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "45",
+    "object_repr": "TrashDeposits object (45)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 47,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "44",
+    "object_repr": "TrashDeposits object (44)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 48,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "43",
+    "object_repr": "TrashDeposits object (43)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 49,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "42",
+    "object_repr": "TrashDeposits object (42)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 50,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "41",
+    "object_repr": "TrashDeposits object (41)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 51,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "40",
+    "object_repr": "TrashDeposits object (40)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 52,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "39",
+    "object_repr": "TrashDeposits object (39)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 53,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "38",
+    "object_repr": "TrashDeposits object (38)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 54,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "37",
+    "object_repr": "TrashDeposits object (37)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 55,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "36",
+    "object_repr": "TrashDeposits object (36)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 56,
+  "fields": {
+    "action_time": "2026-11-02T06:30:27.217Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "35",
+    "object_repr": "TrashDeposits object (35)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 57,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "64",
+    "object_repr": "TrashDeposits object (64)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 58,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "63",
+    "object_repr": "TrashDeposits object (63)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 59,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "62",
+    "object_repr": "TrashDeposits object (62)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 60,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "61",
+    "object_repr": "TrashDeposits object (61)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 61,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "60",
+    "object_repr": "TrashDeposits object (60)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 62,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "59",
+    "object_repr": "TrashDeposits object (59)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 63,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "58",
+    "object_repr": "TrashDeposits object (58)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 64,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "57",
+    "object_repr": "TrashDeposits object (57)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 65,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "56",
+    "object_repr": "TrashDeposits object (56)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 66,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "55",
+    "object_repr": "TrashDeposits object (55)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 67,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "54",
+    "object_repr": "TrashDeposits object (54)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 68,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "53",
+    "object_repr": "TrashDeposits object (53)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 69,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "52",
+    "object_repr": "TrashDeposits object (52)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 70,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "51",
+    "object_repr": "TrashDeposits object (51)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 71,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "50",
+    "object_repr": "TrashDeposits object (50)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 72,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "49",
+    "object_repr": "TrashDeposits object (49)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 73,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "48",
+    "object_repr": "TrashDeposits object (48)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 74,
+  "fields": {
+    "action_time": "2026-11-02T06:45:09.276Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "47",
+    "object_repr": "TrashDeposits object (47)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 75,
+  "fields": {
+    "action_time": "2026-11-03T03:32:34.937Z",
+    "user": [
+      "Allan"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "65",
+    "object_repr": "TrashDeposits object (65)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 76,
+  "fields": {
+    "action_time": "2026-12-02T02:51:14.706Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "79",
+    "object_repr": "TrashDeposits object (79)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 77,
+  "fields": {
+    "action_time": "2026-12-02T02:51:17.863Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "78",
+    "object_repr": "TrashDeposits object (78)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 78,
+  "fields": {
+    "action_time": "2026-12-02T02:51:20.502Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "77",
+    "object_repr": "TrashDeposits object (77)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 79,
+  "fields": {
+    "action_time": "2026-12-02T02:51:23.502Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "76",
+    "object_repr": "TrashDeposits object (76)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 80,
+  "fields": {
+    "action_time": "2026-12-02T02:51:26.087Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "75",
+    "object_repr": "TrashDeposits object (75)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 81,
+  "fields": {
+    "action_time": "2026-12-02T02:51:28.487Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "74",
+    "object_repr": "TrashDeposits object (74)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 82,
+  "fields": {
+    "action_time": "2026-12-02T02:51:30.990Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "73",
+    "object_repr": "TrashDeposits object (73)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 83,
+  "fields": {
+    "action_time": "2026-12-02T02:51:33.327Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "72",
+    "object_repr": "TrashDeposits object (72)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 84,
+  "fields": {
+    "action_time": "2026-12-02T02:51:36.508Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "71",
+    "object_repr": "TrashDeposits object (71)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 85,
+  "fields": {
+    "action_time": "2026-12-02T02:51:38.735Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "70",
+    "object_repr": "TrashDeposits object (70)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 86,
+  "fields": {
+    "action_time": "2026-12-02T02:51:41.335Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "70",
+    "object_repr": "TrashDeposits object (70)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 87,
+  "fields": {
+    "action_time": "2026-12-02T02:51:43.288Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "69",
+    "object_repr": "TrashDeposits object (69)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 88,
+  "fields": {
+    "action_time": "2026-12-02T02:51:45.304Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "68",
+    "object_repr": "TrashDeposits object (68)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 89,
+  "fields": {
+    "action_time": "2026-12-02T02:51:48.886Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "67",
+    "object_repr": "TrashDeposits object (67)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 90,
+  "fields": {
+    "action_time": "2026-12-02T02:51:51.351Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "66",
+    "object_repr": "TrashDeposits object (66)",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Is verified\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 91,
+  "fields": {
+    "action_time": "2026-12-02T03:26:28.187Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "MiTapaLimpiaAPI",
+      "trashdeposits"
+    ],
+    "object_id": "80",
+    "object_repr": "TrashDeposits object (80)",
+    "action_flag": 3,
+    "change_message": ""
+  }
+}
+]
