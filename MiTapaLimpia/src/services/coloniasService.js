@@ -1,8 +1,6 @@
-const COLONIAS_API_URL =
-  "https://desktop-6k514m0.taild1e3b6.ts.net:8444/api/neighbourhoods";
-
+const COLONIAS_API_URL = import.meta.env.VITE_API_URL;
 export const getColonias = async () => {
-  const response = await fetch(COLONIAS_API_URL);
+  const response = await fetch(`${COLONIAS_API_URL}neighbourhoods`);
   if (!response.ok) {
     throw new Error("Failed to fetch colonias");
   }

@@ -1,6 +1,5 @@
-const API_URL = "https://desktop-6k514m0.taild1e3b6.ts.net:8444/api/";
-const SIGHTINGS_API_URL =
-  "https://desktop-6k514m0.taild1e3b6.ts.net:8444/api/truck-sightings";
+const API_URL = import.meta.env.VITE_API_URL;
+const SIGHTINGS_API_URL = import.meta.env.VITE_SIGHTINGS_API_URL;
 
 export const getTrashContainers = async () => {
   const response = await fetch(`${API_URL}trash-deposits`);
