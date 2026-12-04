@@ -24,7 +24,7 @@ const truckIcon = new L.Icon({
 });
 
 const currentLocationIcon = new L.Icon({
-  iconUrl: "/img/current_pos_marker.png",
+  iconUrl: "/img/Current_pos_marker.png",
   shadowUrl: "",
 
   iconSize: [38, 38],
