@@ -6,7 +6,7 @@ import MapController from "./MapController";
 import ContainerPopup from "./ContainerPopup";
 
 const containerIcon = new L.Icon({
-  iconUrl: "./img/container_marker.png",
+  iconUrl: "./public/img/container_marker.png",
   shadowUrl: "",
 
   iconSize: [38, 38],
@@ -15,7 +15,7 @@ const containerIcon = new L.Icon({
 });
 
 const truckIcon = new L.Icon({
-  iconUrl: "./img/truck_marker.png",
+  iconUrl: "./public/img/truck_marker.png",
   shadowUrl: "",
 
   iconSize: [38, 38],
@@ -24,7 +24,7 @@ const truckIcon = new L.Icon({
 });
 
 const currentLocationIcon = new L.Icon({
-  iconUrl: "./img/current_pos_marker.png",
+  iconUrl: "./public/img/current_pos_marker.png",
   shadowUrl: "",
 
   iconSize: [38, 38],

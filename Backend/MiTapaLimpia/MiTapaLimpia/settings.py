@@ -36,7 +36,7 @@ ALLOWED_HOSTS = [
    host.strip()
     for host in os.getenv(
         'ALLOWED_HOSTS',
-        'localhost,127.0.0.1,100.106.133.33,desktop-6k514m0.taild1e3b6.ts.net,https://mitapalimpia.onrender.com'
+        'localhost,127.0.0.1,100.106.133.33,desktop-6k514m0.taild1e3b6.ts.net,mitapalimpia.onrender.com,mitapalimpiaback.onrender.com'
     ).split(',')
 ]
 
