@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { renderToStaticMarkup } from "react-dom/server";
-import SeoContent, { FAQ_ITEMS } from "./SeoContent";
+import SeoContent from "./SeoContent";
+import { FAQ_ITEMS } from "../seo/faqItems.js";
 
 describe("SeoContent", () => {
   const html = renderToStaticMarkup(<SeoContent />);

@@ -11,6 +11,8 @@ import ReportTruckSightingButton from "./components/ReportTruckSightingButton.js
 import TruckSightingModal from "./components/TruckSightingModal.jsx";
 import NearbyContainers from "./components/NearbyContainers.jsx";
 import LoadingOverlay from "./components/LoadingOverlay.jsx";
+import HeaderTitle from "./components/HeaderTitle.jsx";
+import SeoContent from "./components/SeoContent.jsx";
 import {
   getNearbyContainers,
   getTrashContainers,
@@ -258,8 +260,9 @@ function App() {
   };
 
   return (
-    <div className="flex h-dvh flex-col overflow-hidden bg-gradient-to-br from-emerald-50 to-green-100 pb-[env(safe-area-inset-bottom)] lg:h-auto lg:min-h-screen lg:overflow-visible">
+    <div className="flex min-h-dvh flex-col bg-gradient-to-br from-emerald-50 to-green-100 pb-[env(safe-area-inset-bottom)] lg:min-h-screen">
       {showDisclaimer && <DisclaimerModal onClose={handleCloseDisclaimer} />}
+      <div className="flex h-dvh flex-col lg:h-auto">
       <header
         className={`shrink-0 bg-white/80 backdrop-blur-sm shadow-md border-b border-emerald-200 ${
           showDisclaimer ? "blur-sm pointer-events-none" : ""
@@ -270,9 +273,10 @@ function App() {
             <div className="flex items-center">
               <img
                 src="./img/logo_large.png"
-                alt="MiTapaLimpia Logo"
+                alt="MiTapaLimpia — contenedores de basura en Tapachula"
                 className="h-9 sm:h-14 lg:h-20 w-auto"
               />
+              <HeaderTitle />
             </div>
             <div className="flex items-center gap-3">
               <FilterButtons
@@ -428,6 +432,8 @@ function App() {
           </div>
         </div>
       </main>
+      </div>
+      <SeoContent />
       <AddLocationModal
         isOpen={showAddModal}
         onClose={handleCloseAddModal}

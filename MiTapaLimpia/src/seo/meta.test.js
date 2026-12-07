@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
-import { FAQ_ITEMS } from "../components/SeoContent.jsx";
+import { FAQ_ITEMS } from "./faqItems.js";
 
 const html = readFileSync(new URL("../../index.html", import.meta.url), "utf8");
 const robots = readFileSync(
