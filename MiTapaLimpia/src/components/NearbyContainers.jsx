@@ -1,3 +1,5 @@
+import LoadingOverlay from "./LoadingOverlay";
+
 function getContainerIcon(depositType) {
   return depositType === "C" ? "🗑️" : "🚛";
 }
@@ -175,6 +177,7 @@ export default function NearbyContainers({
   containers = [],
   onContainerClick,
   variant = "sidepanel",
+  loading = false,
   expanded = false,
   onToggleExpand,
   extraContainers = [],
@@ -200,7 +203,7 @@ export default function NearbyContainers({
 
     return (
       <div
-        className={`w-full bg-white rounded-xl shadow-lg border border-emerald-200 overflow-hidden ${
+        className={`relative w-full bg-white rounded-xl shadow-lg border border-emerald-200 overflow-hidden ${
           expanded ? "h-full flex flex-col" : ""
         }`}
       >
@@ -276,13 +279,17 @@ export default function NearbyContainers({
             </div>
           </div>
         )}
+        <LoadingOverlay
+          show={loading}
+          message="Cargando contenedores cercanos…"
+        />
       </div>
     );
   }
 
   if (fullList.length === 0) {
     return (
-      <div className="h-full bg-white rounded-xl shadow-lg border border-emerald-200 overflow-hidden flex flex-col">
+      <div className="relative h-full bg-white rounded-xl shadow-lg border border-emerald-200 overflow-hidden flex flex-col">
         <div className="bg-gradient-to-r from-emerald-500 to-green-600 px-4 py-3">
           <h2 className="text-white font-semibold text-base">
             Contenedores Cercanos
@@ -293,12 +300,16 @@ export default function NearbyContainers({
             No hay contenedores disponibles
           </p>
         </div>
+        <LoadingOverlay
+          show={loading}
+          message="Cargando contenedores cercanos…"
+        />
       </div>
     );
   }
 
   return (
-    <div className="h-full bg-white rounded-xl shadow-lg border border-emerald-200 overflow-hidden flex flex-col">
+    <div className="relative h-full bg-white rounded-xl shadow-lg border border-emerald-200 overflow-hidden flex flex-col">
       <div className="bg-gradient-to-r from-emerald-500 to-green-600 px-4 py-3">
         <h2 className="text-white font-semibold text-base">
           Contenedores Cercanos
@@ -325,6 +336,10 @@ export default function NearbyContainers({
           onShowAll={onShowAll}
         />
       )}
+      <LoadingOverlay
+        show={loading}
+        message="Cargando contenedores cercanos…"
+      />
     </div>
   );
 }

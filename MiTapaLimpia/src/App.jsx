@@ -10,6 +10,7 @@ import DisclaimerModal from "./components/DisclaimerModal.jsx";
 import ReportTruckSightingButton from "./components/ReportTruckSightingButton.jsx";
 import TruckSightingModal from "./components/TruckSightingModal.jsx";
 import NearbyContainers from "./components/NearbyContainers.jsx";
+import LoadingOverlay from "./components/LoadingOverlay.jsx";
 import {
   getNearbyContainers,
   getTrashContainers,
@@ -34,7 +35,9 @@ function App() {
   );
   const [showSightingModal, setShowSightingModal] = useState(false);
   const [containers, setContainers] = useState([]);
+  const [containersLoading, setContainersLoading] = useState(true);
   const [nearbyContainers, setNearbyContainers] = useState([]);
+  const [nearbyLoading, setNearbyLoading] = useState(true);
   const [containersRefresh, setContainersRefresh] = useState(0);
   const [nearbyExpanded, setNearbyExpanded] = useState(false);
   const [extraCount, setExtraCount] = useState(0);
@@ -96,12 +99,15 @@ function App() {
 
   useEffect(() => {
     const fetchContainers = async () => {
+      setContainersLoading(true);
       try {
         const data = await getTrashContainers();
         setContainers(data || []);
       } catch (error) {
         console.error("Error fetching containers:", error);
         setContainers([]);
+      } finally {
+        setContainersLoading(false);
       }
     };
 
@@ -110,6 +116,7 @@ function App() {
 
   useEffect(() => {
     const fetchNearbyContainers = async () => {
+      setNearbyLoading(true);
       try {
         const response = await getNearbyContainers(nearbyLocation);
 
@@ -119,6 +126,8 @@ function App() {
       } catch {
         notify("error", "Error al obtener los contenedores cercanos");
         setNearbyContainers([]);
+      } finally {
+        setNearbyLoading(false);
       }
     };
     if (nearbyLocation) {
@@ -296,6 +305,11 @@ function App() {
                   locateUserTrigger={locateUserTrigger}
                 />
 
+                <LoadingOverlay
+                  show={containersLoading}
+                  message="Cargando contenedores…"
+                />
+
                 <div
                   className={`absolute right-3 bottom-6 z-[1000] flex-col gap-2 items-center lg:right-4 lg:bottom-6 lg:flex ${
                     isSelectingLocation || isConfirmingLocation
@@ -383,6 +397,7 @@ function App() {
                 <NearbyContainers
                   variant="carousel"
                   containers={nearbyContainers}
+                  loading={nearbyLoading}
                   onContainerClick={handleContainerClick}
                   expanded={nearbyExpanded}
                   onToggleExpand={handleToggleNearby}
@@ -402,6 +417,7 @@ function App() {
               <NearbyContainers
                 variant="sidepanel"
                 containers={nearbyContainers}
+                loading={nearbyLoading}
                 onContainerClick={handleContainerClick}
                 extraContainers={extraContainers}
                 extraCount={extraCount}
