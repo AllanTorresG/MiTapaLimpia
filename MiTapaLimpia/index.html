@@ -1,11 +1,128 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+    <link rel="icon" type="image/png" href="/favicon-512.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mi Tapa Limpia</title>
-    <link href="/src/style.css" rel="stylesheet" />
+    <title>Contenedores de basura en Tapachula | MiTapaLimpia</title>
+    <meta
+      name="description"
+      content="Encuentra en el mapa contenedores de basura, sitios de recolección y rutas del camión en Tapachula, Chiapas. Reporta y verifica puntos con tu comunidad."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://mitapalimpia.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MiTapaLimpia" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:url" content="https://mitapalimpia.com/" />
+    <meta
+      property="og:title"
+      content="Contenedores de basura en Tapachula | MiTapaLimpia"
+    />
+    <meta
+      property="og:description"
+      content="Encuentra en el mapa contenedores de basura, sitios de recolección y rutas del camión en Tapachula, Chiapas. Reporta y verifica puntos con tu comunidad."
+    />
+    <meta property="og:image" content="https://mitapalimpia.com/img/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="MiTapaLimpia — contenedores de basura en Tapachula"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Contenedores de basura en Tapachula | MiTapaLimpia"
+    />
+    <meta
+      name="twitter:description"
+      content="Encuentra en el mapa contenedores de basura, sitios de recolección y rutas del camión en Tapachula, Chiapas. Reporta y verifica puntos con tu comunidad."
+    />
+    <meta name="twitter:image" content="https://mitapalimpia.com/img/og-image.png" />
+    <meta name="theme-color" content="#10b981" />
+    <link rel="preconnect" href="https://mitapalimpiaback.onrender.com" />
+    <link rel="preconnect" href="https://a.tile.openstreetmap.org" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "MiTapaLimpia",
+            "url": "https://mitapalimpia.com/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Web",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "MXN"
+            }
+          },
+          {
+            "@type": "Organization",
+            "name": "MiTapaLimpia",
+            "url": "https://mitapalimpia.com/",
+            "logo": "https://mitapalimpia.com/img/logo.png",
+            "areaServed": {
+              "@type": "City",
+              "name": "Tapachula"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "name": "MiTapaLimpia",
+            "url": "https://mitapalimpia.com/"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Dónde puedo tirar basura en Tapachula?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Consulta el mapa de MiTapaLimpia: muestra los contenedores de basura públicos y los sitios de recolección en Tapachula, Chiapas. También puedes ver los puntos cercanos a tu ubicación."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué son los sitios de recolección?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Son puntos de acopio donde los tricicleros recogen residuos en Tapachula. En el mapa aparecen con su propio icono y su uso puede tener un costo."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cómo reporto un contenedor nuevo o dañado?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Usa el botón de agregar ubicación en el mapa para proponer un contenedor nuevo, o reporta el daño de un contenedor existente. La comunidad verifica cada reporte."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuándo pasa el camión de basura en mi colonia?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Los vecinos reportan el paso del camión de recolección por colonia. Revisa la información de ruta de recolección de tu colonia para ver el día y horario aproximado."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿MiTapaLimpia es una página oficial del gobierno?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. MiTapaLimpia es un proyecto vecinal comunitario y no tiene relación con el gobierno municipal de Tapachula."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
