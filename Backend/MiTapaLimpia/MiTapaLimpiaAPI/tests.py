@@ -212,6 +212,21 @@ class ReportContainerAbsentTests(TestCase):
             ContainerReport.objects.filter(container=self.container).count(), 1
         )
 
+    def test_second_absence_report_on_unverified_container_deletes_deposit(self):
+        self.container.is_verified = False
+        self.container.save(update_fields=["is_verified"])
+
+        self.report(str(uuid.uuid4()))
+        self.report(str(uuid.uuid4()))
+
+        self.assertFalse(
+            TrashDeposits.objects.filter(id=self.container.id).exists()
+        )
+        self.assertEqual(
+            ContainerReport.objects.filter(container_id=self.container.id).count(),
+            0,
+        )
+
 
 class ReportContainerDamageTests(TestCase):
     def setUp(self):
@@ -263,3 +278,6 @@ class ReportContainerDamageTests(TestCase):
         self.assertEqual(
             ContainerDamage.objects.filter(container=self.container).count(), 1
         )
+
+
+

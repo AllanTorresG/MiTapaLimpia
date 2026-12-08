@@ -176,8 +176,8 @@ def report_location_view(request):
             report_count = container.reports.count()
     
             if container.is_verified == False and report_count >= 2:
-                
-                 container.delete
+
+                 container.delete()
 
             elif report_count >= 2:
                     container.is_verified = False
