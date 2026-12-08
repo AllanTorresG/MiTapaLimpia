@@ -5,6 +5,7 @@ import {
   reportContainerView,
   verifyContainer,
 } from "../services/containerService";
+import { getDeviceId } from "../utils/deviceId.js";
 
 const svgProps = {
   fill: "none",
@@ -114,12 +115,6 @@ export default function ContainerPopup({ container }) {
   const typeLabel = isContainer ? "Contenedor" : "Sitio de recolección";
   const { notify } = useNotification();
 
-  const deviceId = localStorage.getItem("device_id");
-  if (!deviceId) {
-    const newDeviceId = crypto.randomUUID();
-    localStorage.setItem("device_id", newDeviceId);
-  }
-
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handdleVerification = async (e) => {
@@ -130,7 +125,7 @@ export default function ContainerPopup({ container }) {
     try {
       const dataToSend = {
         container_id: container.id,
-        device_id: deviceId,
+        device_id: getDeviceId(),
       };
 
       await verifyContainer(dataToSend);
@@ -153,7 +148,7 @@ export default function ContainerPopup({ container }) {
     try {
       const dataToSend = {
         container_id: container.id,
-        device_id: deviceId,
+        device_id: getDeviceId(),
       };
 
       await reportContainerDamage(dataToSend);
@@ -173,7 +168,7 @@ export default function ContainerPopup({ container }) {
     try {
       const dataToSend = {
         container_id: container.id,
-        device_id: deviceId,
+        device_id: getDeviceId(),
       };
 
       await reportContainerView(dataToSend);
