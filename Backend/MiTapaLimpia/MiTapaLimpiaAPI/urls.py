@@ -1,5 +1,5 @@
 from django.urls import path
-from .views import TrashDepositView, NeighbourhoodsView, nearby_containers, verify_Container_View, report_location_view, report_damage_view
+from .views import TrashDepositView, NeighbourhoodsView, nearby_containers, verify_Container_View, report_location_view, report_damage_view, truck_sighting_view, truck_sighting_summary
 
 urlpatterns = [
     path('trash-deposits', TrashDepositView, name = 'trash-deposits-list'),
@@ -7,6 +7,9 @@ urlpatterns = [
     path('containers/nearby/', nearby_containers),
     path('verify-container/', verify_Container_View),
     path('report-container/', report_location_view),
-    path('report-damage/', report_damage_view)
+    path('report-damage/', report_damage_view),
+    path('truck-sightings/summary/', truck_sighting_summary, name = 'truck-sightings-summary'),
+    path('truck-sightings/', truck_sighting_view, name = 'truck-sightings-create'),
+    path('truck-sightings', truck_sighting_view, name = 'truck-sightings-create-no-slash'),
 
 ]
