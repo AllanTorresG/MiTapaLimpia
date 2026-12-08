@@ -1,7 +1,7 @@
 from rest_framework import generics, status
 from rest_framework.decorators import api_view, throttle_classes
 from rest_framework.response import Response
-from .models import TrashDeposits, Neighbourhoods, ContainerVerification, ContainerReport, TruckSighting, TRUCK_SIGHTING_DAYS, TRUCK_SIGHTING_TIME_RANGES
+from .models import TrashDeposits, Neighbourhoods, ContainerVerification, ContainerReport, ContainerDamage, TruckSighting, TRUCK_SIGHTING_DAYS, TRUCK_SIGHTING_TIME_RANGES
 from .serializers import TrashDepositsSerializer, NeighbourhoodsSerializer, FeedbackSerializer
 from .throttles import CreateDepositThrottle, FeedbackThrottle
 from geopy.distance import geodesic
@@ -219,22 +219,22 @@ def report_damage_view(request):
                 {"error":"Container not found"}, status=404
             )
     
-    already_reported = ContainerReport.objects.filter(
+    already_reported = ContainerDamage.objects.filter(
             container = container,
             device_id = device_id
         ).exists()
-    
+
     if already_reported:
             return Response ( {
                         "status": True,
                         "message": "Ya has reportado este contenedor."
                     },
                     status=409)
-        
+
 
     try:
         with transaction.atomic():
-            ContainerReport.objects.create(
+            ContainerDamage.objects.create(
                     container = container,
                     device_id = device_id,
                 )
