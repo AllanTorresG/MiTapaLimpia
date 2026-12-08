@@ -164,6 +164,7 @@ CORS_ALLOWED_ORIGINS = [
 REST_FRAMEWORK = {
     "DEFAULT_THROTTLE_RATES": {
         "create_deposit": "10/hour",
+        "feedback": "5/hour",
     },
     "NUM_PROXIES": 1,
 }

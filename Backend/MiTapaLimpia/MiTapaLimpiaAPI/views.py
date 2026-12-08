@@ -2,8 +2,8 @@ from rest_framework import generics, status
 from rest_framework.decorators import api_view, throttle_classes
 from rest_framework.response import Response
 from .models import TrashDeposits, Neighbourhoods, ContainerVerification, ContainerReport, TruckSighting, TRUCK_SIGHTING_DAYS, TRUCK_SIGHTING_TIME_RANGES
-from .serializers import TrashDepositsSerializer, NeighbourhoodsSerializer
-from .throttles import CreateDepositThrottle
+from .serializers import TrashDepositsSerializer, NeighbourhoodsSerializer, FeedbackSerializer
+from .throttles import CreateDepositThrottle, FeedbackThrottle
 from geopy.distance import geodesic
 from django.db import IntegrityError, transaction
 from django.db.models import Count
@@ -370,3 +370,24 @@ def truck_sighting_summary(request):
         })
 
     return Response(rows)
+
+
+@api_view(['POST'])
+@throttle_classes([FeedbackThrottle])
+def feedback_view(request):
+
+    serializer = FeedbackSerializer(data = request.data)
+
+    if serializer.is_valid():
+
+        serializer.save()
+
+        return Response(
+            {"message": "Reporte registrado correctamente"},
+            status = status.HTTP_201_CREATED
+        )
+
+    return Response(
+        serializer.errors,
+        status = status.HTTP_400_BAD_REQUEST
+    )

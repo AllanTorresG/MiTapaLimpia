@@ -12,3 +12,16 @@ class CreateDepositThrottle(SimpleRateThrottle):
             "scope": self.scope,
             "ident": self.get_ident(request),
         }
+
+
+class FeedbackThrottle(SimpleRateThrottle):
+    scope = "feedback"
+
+    def get_cache_key(self, request, view):
+        if request.method != "POST":
+            return None
+
+        return self.cache_format % {
+            "scope": self.scope,
+            "ident": self.get_ident(request),
+        }

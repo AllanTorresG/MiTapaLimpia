@@ -125,6 +125,23 @@ class ContainerDamage(models.Model):
             )
         ]
 
+class Feedback(models.Model):
+
+    id = models.UUIDField(
+        primary_key=True,
+        default=uuid.uuid4,
+        editable=False,
+    )
+
+    class Kind(models.TextChoices):
+        error = 'error', 'Error'
+        sugerencia = 'sugerencia', 'Sugerencia'
+
+    kind = models.CharField(max_length = 20, choices = Kind.choices)
+    message = models.TextField()
+    device_id = models.UUIDField()
+    created_at = models.DateTimeField(auto_now_add=True)
+
 class TruckSighting(models.Model):
     id = models.UUIDField(
         primary_key=True,
