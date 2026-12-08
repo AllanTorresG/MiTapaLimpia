@@ -18,3 +18,6 @@ venv/
 
 # IDE
 .vscode/
+
+# Production data dumps (contain auth material: password hashes, session keys)
+Backend/MiTapaLimpia/datos*.json
