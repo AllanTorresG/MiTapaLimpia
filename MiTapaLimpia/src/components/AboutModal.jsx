@@ -1,6 +1,7 @@
 import SeoContent from "./SeoContent.jsx";
+import DonationSection from "./DonationSection.jsx";
 
-export default function AboutModal({ isOpen, onClose }) {
+export default function AboutModal({ isOpen, onClose, onOpenFeedback }) {
   if (!isOpen) return null;
 
   return (
@@ -38,6 +39,14 @@ export default function AboutModal({ isOpen, onClose }) {
 
         <div className="overflow-y-auto p-6">
           <SeoContent />
+          <DonationSection />
+          <button
+            type="button"
+            onClick={onOpenFeedback}
+            className="mt-4 text-sm text-emerald-700 underline transition-colors hover:text-emerald-800"
+          >
+            ¿Encontraste un error o tienes una sugerencia? Reportarlo
+          </button>
         </div>
       </div>
     </div>

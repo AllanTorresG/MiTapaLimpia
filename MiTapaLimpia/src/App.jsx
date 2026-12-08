@@ -13,6 +13,7 @@ import NearbyContainers from "./components/NearbyContainers.jsx";
 import LoadingOverlay from "./components/LoadingOverlay.jsx";
 import HeaderTitle from "./components/HeaderTitle.jsx";
 import AboutModal from "./components/AboutModal.jsx";
+import FeedbackModal from "./components/FeedbackModal.jsx";
 import {
   getNearbyContainers,
   getTrashContainers,
@@ -37,6 +38,7 @@ function App() {
   );
   const [showSightingModal, setShowSightingModal] = useState(false);
   const [showAbout, setShowAbout] = useState(false);
+  const [showFeedback, setShowFeedback] = useState(false);
   const [containers, setContainers] = useState([]);
   const [containersLoading, setContainersLoading] = useState(true);
   const [nearbyContainers, setNearbyContainers] = useState([]);
@@ -282,6 +284,28 @@ function App() {
             <div className="flex items-center justify-center gap-2 sm:justify-end sm:gap-3">
               <button
                 type="button"
+                onClick={() => setShowFeedback(true)}
+                aria-label="Reportar un error o sugerencia"
+                className="flex h-11 min-w-11 items-center justify-center gap-2 rounded-full border border-emerald-200 bg-white px-3 text-sm font-medium text-emerald-800 shadow-sm transition-colors hover:bg-emerald-50"
+              >
+                <svg
+                  className="h-5 w-5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 01-4-.84L3 20l1.3-3.9A7.9 7.9 0 013 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
+                  />
+                </svg>
+                <span className="hidden sm:inline">Reportar</span>
+              </button>
+              <button
+                type="button"
                 onClick={() => setShowAbout(true)}
                 aria-label="Acerca de MiTapaLimpia"
                 className="flex h-11 min-w-11 items-center justify-center gap-2 rounded-full border border-emerald-200 bg-white px-3 text-sm font-medium text-emerald-800 shadow-sm transition-colors hover:bg-emerald-50"
@@ -459,6 +483,14 @@ function App() {
       <AboutModal
         isOpen={showAbout}
         onClose={() => setShowAbout(false)}
+        onOpenFeedback={() => {
+          setShowAbout(false);
+          setShowFeedback(true);
+        }}
+      />
+      <FeedbackModal
+        isOpen={showFeedback}
+        onClose={() => setShowFeedback(false)}
       />
       <AddLocationModal
         isOpen={showAddModal}
