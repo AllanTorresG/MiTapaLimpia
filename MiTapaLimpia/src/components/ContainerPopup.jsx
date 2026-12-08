@@ -234,7 +234,8 @@ export default function ContainerPopup({ container }) {
           <button
             type="button"
             onClick={handdleView}
-            className="flex min-h-11 w-full items-center gap-2 rounded-lg border border-gray-200 bg-white px-2.5 py-2 text-left text-xs font-medium text-gray-700 transition-colors hover:border-gray-300 hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-1 active:scale-[0.99]"
+            disabled={isSubmitting}
+            className="flex min-h-11 w-full items-center gap-2 rounded-lg border border-gray-200 bg-white px-2.5 py-2 text-left text-xs font-medium text-gray-700 transition-colors hover:border-gray-300 hover:bg-gray-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-1 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <EyeOffIcon className="h-4 w-4 flex-shrink-0 text-gray-400" />
             No veo el contenedor
@@ -242,7 +243,8 @@ export default function ContainerPopup({ container }) {
           <button
             type="button"
             onClick={handdleDamage}
-            className="flex min-h-11 w-full items-center gap-2 rounded-lg border border-amber-200 bg-amber-50/60 px-2.5 py-2 text-left text-xs font-medium text-amber-800 transition-colors hover:bg-amber-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:ring-offset-1 active:scale-[0.99]"
+            disabled={isSubmitting}
+            className="flex min-h-11 w-full items-center gap-2 rounded-lg border border-amber-200 bg-amber-50/60 px-2.5 py-2 text-left text-xs font-medium text-amber-800 transition-colors hover:bg-amber-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:ring-offset-1 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <AlertIcon className="h-4 w-4 flex-shrink-0 text-amber-500" />
             El contenedor está dañado
@@ -251,7 +253,8 @@ export default function ContainerPopup({ container }) {
             <button
               type="button"
               onClick={handdleVerification}
-              className="flex min-h-11 w-full items-center justify-center gap-1.5 rounded-lg bg-gradient-to-r from-emerald-500 to-green-600 px-3 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:from-emerald-600 hover:to-green-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-1 active:scale-[0.99]"
+              disabled={isSubmitting}
+              className="flex min-h-11 w-full items-center justify-center gap-1.5 rounded-lg bg-gradient-to-r from-emerald-500 to-green-600 px-3 py-2 text-xs font-semibold text-white shadow-sm transition-all hover:from-emerald-600 hover:to-green-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-1 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed"
             >
               <ShieldCheckIcon className="h-4 w-4 flex-shrink-0" />
               Verificar este contenedor
