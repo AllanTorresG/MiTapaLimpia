@@ -1,82 +1,58 @@
 import { useState, useEffect } from "react";
 import { getColonias } from "../services/coloniasService";
 import { reportTruckSighting } from "../services/containerService";
-
-const DAYS = [
-  "Lunes",
-  "Martes",
-  "Miércoles",
-  "Jueves",
-  "Viernes",
-  "Sábado",
-  "Domingo",
-];
-
-const TIME_RANGES = [
-  "06:00 - 08:00",
-  "08:00 - 10:00",
-  "10:00 - 12:00",
-  "12:00 - 14:00",
-  "14:00 - 16:00",
-  "16:00 - 18:00",
-  "18:00 - 20:00",
-  "20:00 - 22:00",
-];
+import {
+  TRUCK_SIGHTING_DAYS,
+  TRUCK_SIGHTING_TIME_RANGES,
+  isTruckSightingComplete,
+  buildTruckSightingPayload,
+} from "../utils/truckSighting";
 
 export default function TruckSightingModal({ isOpen, onClose }) {
   const [colonias, setColonias] = useState([]);
   const [loadingColonias, setLoadingColonias] = useState(false);
   const [errorColonias, setErrorColonias] = useState(null);
   const [formData, setFormData] = useState({
-    neighbourhood: "",
+    colony: "",
     day: "",
     time_range: "",
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState(null);
+  const [reloadKey, setReloadKey] = useState(0);
 
   useEffect(() => {
-    if (isOpen) {
-      fetchColonias();
-    }
-  }, [isOpen]);
+    if (!isOpen) return;
 
-  const fetchColonias = async () => {
-    setLoadingColonias(true);
-    setErrorColonias(null);
-    try {
-      const data = await getColonias();
-      setColonias(Array.isArray(data) ? data : []);
-    } catch (err) {
-      setErrorColonias(
-        "No se pudieron cargar las colonias. Por favor intenta nuevamente.",
-      );
-    } finally {
-      setLoadingColonias(false);
-    }
-  };
+    let active = true;
+
+    const fetchColonias = async () => {
+      setLoadingColonias(true);
+      setErrorColonias(null);
+      try {
+        const data = await getColonias();
+        if (!active) return;
+        setColonias(Array.isArray(data) ? data : []);
+      } catch {
+        if (active) {
+          setErrorColonias(
+            "No se pudieron cargar las colonias. Por favor intenta nuevamente.",
+          );
+        }
+      } finally {
+        if (active) setLoadingColonias(false);
+      }
+    };
+
+    fetchColonias();
+
+    return () => {
+      active = false;
+    };
+  }, [isOpen, reloadKey]);
 
   const handleColoniaChange = (e) => {
-    const selectedValue = e.target.value;
-    if (!selectedValue) {
-      setFormData((prev) => ({ ...prev, colony: "", zip_code: "" }));
-      return;
-    }
-
-    const selectedColonia = colonias.find((col) => {
-      if (col.id) return col.id.toString() === selectedValue;
-      if (col.colony && col.zip_code) return `${col.colony}` === selectedValue;
-      if (col.label) return col.label === selectedValue;
-      return false;
-    });
-
-    if (selectedColonia) {
-      const colonyName = selectedColonia.colony || selectedColonia.name || "";
-      setFormData((prev) => ({
-        ...prev,
-        colony: colonyName,
-      }));
-    }
+    setFormData((prev) => ({ ...prev, colony: e.target.value }));
   };
 
   const handleChange = (e) => {
@@ -87,7 +63,7 @@ export default function TruckSightingModal({ isOpen, onClose }) {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    if (!formData.colony || !formData.day || !formData.time_range) {
+    if (!isTruckSightingComplete(formData)) {
       setError("Por favor completa todos los campos");
       return;
     }
@@ -96,7 +72,13 @@ export default function TruckSightingModal({ isOpen, onClose }) {
     setError(null);
 
     try {
-      await reportTruckSighting(formData);
+      let deviceId = localStorage.getItem("device_id");
+      if (!deviceId) {
+        deviceId = crypto.randomUUID();
+        localStorage.setItem("device_id", deviceId);
+      }
+
+      await reportTruckSighting(buildTruckSightingPayload(formData, deviceId));
       alert("Reporte enviado correctamente");
       setFormData({
         colony: "",
@@ -105,7 +87,7 @@ export default function TruckSightingModal({ isOpen, onClose }) {
       });
       onClose();
     } catch (err) {
-      setError("Error al enviar el reporte. Por favor intenta nuevamente.");
+      setError(err.message || "Error al enviar el reporte. Por favor intenta nuevamente.");
     } finally {
       setIsSubmitting(false);
     }
@@ -114,7 +96,6 @@ export default function TruckSightingModal({ isOpen, onClose }) {
   const handleClose = () => {
     setFormData({
       colony: "",
-      zip_code: "",
       day: "",
       time_range: "",
     });
@@ -192,7 +173,7 @@ export default function TruckSightingModal({ isOpen, onClose }) {
                 </div>
                 <button
                   type="button"
-                  onClick={fetchColonias}
+                  onClick={() => setReloadKey((k) => k + 1)}
                   className="inline-flex min-h-11 items-center px-1 text-xs text-blue-600 underline hover:text-blue-700"
                 >
                   Reintentar
@@ -227,7 +208,7 @@ export default function TruckSightingModal({ isOpen, onClose }) {
               required
             >
               <option value="">Selecciona un día</option>
-              {DAYS.map((day) => (
+              {TRUCK_SIGHTING_DAYS.map((day) => (
                 <option key={day} value={day}>
                   {day}
                 </option>
@@ -247,7 +228,7 @@ export default function TruckSightingModal({ isOpen, onClose }) {
               required
             >
               <option value="">Selecciona un rango horario</option>
-              {TIME_RANGES.map((range) => (
+              {TRUCK_SIGHTING_TIME_RANGES.map((range) => (
                 <option key={range} value={range}>
                   {range}
                 </option>
@@ -259,6 +240,12 @@ export default function TruckSightingModal({ isOpen, onClose }) {
             <div className="bg-red-50 border border-red-200 rounded-lg p-3">
               <p className="text-sm text-red-600">{error}</p>
             </div>
+          )}
+
+          {!isTruckSightingComplete(formData) && (
+            <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2">
+              Selecciona colonia, día y rango horario para habilitar el envío.
+            </p>
           )}
 
           <div className="flex gap-3 pt-4">
@@ -273,9 +260,7 @@ export default function TruckSightingModal({ isOpen, onClose }) {
             <button
               type="submit"
               className="min-h-11 flex-1 px-4 py-2 bg-gradient-to-r from-blue-500 to-indigo-600 text-white rounded-lg hover:from-blue-600 hover:to-indigo-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
-              disabled={
-                !formData.colony || !formData.day || !formData.time_range
-              }
+              disabled={!isTruckSightingComplete(formData)}
             >
               {isSubmitting ? "Enviando..." : "Enviar Reporte"}
             </button>

@@ -1,10 +1,17 @@
 import { getTrashContainers } from "../services/containerService";
-import { useState, useEffect } from "react";
+import { getColonias } from "../services/coloniasService";
+import { getRoutesSummary } from "../services/routesService";
+import { useState, useEffect, useMemo } from "react";
 
 export default function InfoPanel({ filter, onClose, className = "" }) {
   const [containers, setContainers] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [colonias, setColonias] = useState([]);
+  const [selectedColonia, setSelectedColonia] = useState("");
+  const [routesSummary, setRoutesSummary] = useState([]);
+  const [routesLoading, setRoutesLoading] = useState(false);
+  const [routesError, setRoutesError] = useState(null);
 
   useEffect(() => {
     const fetchContainers = async () => {
@@ -20,6 +27,45 @@ export default function InfoPanel({ filter, onClose, className = "" }) {
 
     fetchContainers();
   }, []);
+
+  useEffect(() => {
+    if (filter !== "rutas") return;
+
+    let active = true;
+
+    const fetchRoutesData = async () => {
+      setRoutesLoading(true);
+      setRoutesError(null);
+      try {
+        const [coloniasData, summaryData] = await Promise.all([
+          getColonias(),
+          getRoutesSummary(),
+        ]);
+        if (!active) return;
+        setColonias(Array.isArray(coloniasData) ? coloniasData : []);
+        setRoutesSummary(Array.isArray(summaryData) ? summaryData : []);
+      } catch {
+        if (active) {
+          setRoutesError("No se pudieron cargar los reportes de rutas.");
+        }
+      } finally {
+        if (active) setRoutesLoading(false);
+      }
+    };
+
+    fetchRoutesData();
+
+    return () => {
+      active = false;
+    };
+  }, [filter]);
+
+  const routesRow = useMemo(
+    () =>
+      routesSummary.find((row) => row.neighbourhood === selectedColonia) ||
+      null,
+    [routesSummary, selectedColonia],
+  );
 
   const containersCount = containers.filter(
     (container) => container.deposit_T === "C",
@@ -109,42 +155,149 @@ export default function InfoPanel({ filter, onClose, className = "" }) {
       </div>
 
       <div className="flex-1 min-h-0 overflow-y-auto p-3 sm:p-6">
-        <div className="space-y-2 sm:space-y-4">
-          <p className="text-gray-600 text-xs sm:text-sm leading-snug sm:leading-relaxed">
-            {config.description}
-          </p>
+        {filter === "rutas" ? (
+          <div className="space-y-3 sm:space-y-4">
+            <p className="text-gray-600 text-xs sm:text-sm leading-snug sm:leading-relaxed">
+              {config.description}
+            </p>
 
-          <div className="border-t border-gray-200 pt-2.5 sm:pt-4">
-            <h3 className="font-medium text-gray-800 text-sm sm:text-base mb-1.5 sm:mb-3">
-              Información General
-            </h3>
-            <div className="space-y-2 text-xs sm:text-sm text-gray-600">
-              <div className="flex justify-between">
-                <span>Total registrados:</span>
-                <span className="font-medium text-gray-800">
-                  {config.registrados}
-                </span>
-              </div>
-              <div className="flex justify-between">
-                <span>Verificados:</span>
-                <span className="font-medium text-gray-800">
-                  {config.verificados}
-                </span>
-              </div>
-            </div>
-          </div>
-
-          <div className="border-t border-gray-200 pt-2.5 sm:pt-4">
-            <h3 className="font-medium text-gray-800 text-sm sm:text-base mb-2">
-              Detalles
-            </h3>
-            <div className="bg-gray-50 rounded-lg p-2.5 sm:p-4 text-center">
-              <p className="text-gray-500 text-xs sm:text-sm">
-                {config.informacion}
+            <div className="rounded-lg border border-amber-200 bg-amber-50 p-3">
+              <p className="text-xs sm:text-sm text-amber-800">
+                La información mostrada es un promedio basado en reportes de
+                otros usuarios; no es información proporcionada por el
+                municipio.
               </p>
             </div>
+
+            <div>
+              <label
+                htmlFor="routes-colonia"
+                className="block text-sm font-medium text-gray-700 mb-2"
+              >
+                Colonia
+              </label>
+              <select
+                id="routes-colonia"
+                value={selectedColonia}
+                onChange={(e) => setSelectedColonia(e.target.value)}
+                className="min-h-11 w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition-colors text-sm"
+              >
+                <option value="">Selecciona una colonia</option>
+                {colonias.map((col) => (
+                  <option
+                    key={`${col.zip_code}-${col.neighbourhood}`}
+                    value={col.neighbourhood}
+                  >
+                    {col.neighbourhood} CP: {col.zip_code}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            {routesLoading && (
+              <div className="bg-gray-50 rounded-lg p-4 text-center">
+                <p className="text-gray-500 text-sm">Cargando reportes...</p>
+              </div>
+            )}
+
+            {routesError && (
+              <div className="bg-red-50 border border-red-200 rounded-lg p-3">
+                <p className="text-sm text-red-600">{routesError}</p>
+              </div>
+            )}
+
+            {!routesLoading && !routesError && !selectedColonia && (
+              <div className="bg-gray-50 rounded-lg p-4 text-center">
+                <p className="text-gray-500 text-sm">
+                  Selecciona una colonia para ver los días con más reportes.
+                </p>
+              </div>
+            )}
+
+            {!routesLoading && !routesError && selectedColonia && !routesRow && (
+              <div className="bg-gray-50 rounded-lg p-4 text-center">
+                <p className="text-gray-500 text-sm">
+                  Aún no hay reportes para esta colonia.
+                </p>
+              </div>
+            )}
+
+            {!routesLoading && !routesError && routesRow && (
+              <div className="space-y-2">
+                <h3 className="font-medium text-gray-800 text-sm sm:text-base">
+                  Días con más reportes
+                </h3>
+                {routesRow.days.map((dayInfo) => (
+                  <div
+                    key={dayInfo.day}
+                    className="flex items-center justify-between gap-2 bg-gray-50 rounded-lg px-3 py-2.5 text-xs sm:text-sm"
+                  >
+                    <span className="font-medium text-gray-800">
+                      {dayInfo.day}
+                    </span>
+                    <span className="text-gray-600">{dayInfo.time_range}</span>
+                    <span className="text-gray-500">
+                      {dayInfo.reports} reporte
+                      {dayInfo.reports === 1 ? "" : "s"}
+                    </span>
+                  </div>
+                ))}
+                <p className="text-xs text-gray-500">
+                  Total de reportes: {routesRow.total_reports}
+                </p>
+              </div>
+            )}
           </div>
-        </div>
+        ) : (
+          <div className="space-y-2 sm:space-y-4">
+            <p className="text-gray-600 text-xs sm:text-sm leading-snug sm:leading-relaxed">
+              {config.description}
+            </p>
+
+            {loading && (
+              <div className="bg-gray-50 rounded-lg p-4 text-center">
+                <p className="text-gray-500 text-sm">Cargando depósitos...</p>
+              </div>
+            )}
+
+            {error && (
+              <div className="bg-red-50 border border-red-200 rounded-lg p-3">
+                <p className="text-sm text-red-600">{error}</p>
+              </div>
+            )}
+
+            <div className="border-t border-gray-200 pt-2.5 sm:pt-4">
+              <h3 className="font-medium text-gray-800 text-sm sm:text-base mb-1.5 sm:mb-3">
+                Información General
+              </h3>
+              <div className="space-y-2 text-xs sm:text-sm text-gray-600">
+                <div className="flex justify-between">
+                  <span>Total registrados:</span>
+                  <span className="font-medium text-gray-800">
+                    {config.registrados}
+                  </span>
+                </div>
+                <div className="flex justify-between">
+                  <span>Verificados:</span>
+                  <span className="font-medium text-gray-800">
+                    {config.verificados}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div className="border-t border-gray-200 pt-2.5 sm:pt-4">
+              <h3 className="font-medium text-gray-800 text-sm sm:text-base mb-2">
+                Detalles
+              </h3>
+              <div className="bg-gray-50 rounded-lg p-2.5 sm:p-4 text-center">
+                <p className="text-gray-500 text-xs sm:text-sm">
+                  {config.informacion}
+                </p>
+              </div>
+            </div>
+          </div>
+        )}
       </div>
     </div>
   );

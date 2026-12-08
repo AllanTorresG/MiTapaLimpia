@@ -1,9 +1,4 @@
 const API_URL = import.meta.env.VITE_API_URL;
-const SIGHTINGS_API_URL = import.meta.env.VITE_SIGHTINGS_API_URL;
-
-console.log("Variables Vite:", import.meta.env);
-console.log("API_URL:", API_URL);
-console.log("SIGHTINGS_API_URL:", SIGHTINGS_API_URL);
 
 export const getTrashContainers = async () => {
   const response = await fetch(`${API_URL}trash-deposits`);
@@ -98,7 +93,7 @@ export const verifyContainer = async (data) => {
 };
 
 export const reportTruckSighting = async (data) => {
-  const response = await fetch(SIGHTINGS_API_URL, {
+  const response = await fetch(`${API_URL}truck-sightings/`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -112,5 +107,5 @@ export const reportTruckSighting = async (data) => {
     throw new Error(result.message);
   }
 
-  return response.json();
+  return result;
 };
