@@ -2,6 +2,8 @@
 
 **A community-driven platform for a cleaner city.**
 
+**Version 1.0**
+
 MiTapaLimpia is a web application designed to help citizens locate public waste containers in Tapachula, Chiapas, Mexico. Through interactive maps and geolocation, users can discover nearby waste disposal points, report new locations, and help verify existing containers.
 
 Our goal is to encourage community participation and promote responsible waste disposal to build cleaner and more sustainable communities.
