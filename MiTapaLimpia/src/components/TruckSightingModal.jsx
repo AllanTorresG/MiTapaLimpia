@@ -7,8 +7,10 @@ import {
   isTruckSightingComplete,
   buildTruckSightingPayload,
 } from "../utils/truckSighting";
+import { useNotification } from "../context/notificationStore.js";
 
 export default function TruckSightingModal({ isOpen, onClose }) {
+  const { notify } = useNotification();
   const [colonias, setColonias] = useState([]);
   const [loadingColonias, setLoadingColonias] = useState(false);
   const [errorColonias, setErrorColonias] = useState(null);
@@ -18,7 +20,6 @@ export default function TruckSightingModal({ isOpen, onClose }) {
     time_range: "",
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [error, setError] = useState(null);
   const [reloadKey, setReloadKey] = useState(0);
 
   useEffect(() => {
@@ -64,12 +65,11 @@ export default function TruckSightingModal({ isOpen, onClose }) {
     e.preventDefault();
 
     if (!isTruckSightingComplete(formData)) {
-      setError("Por favor completa todos los campos");
+      notify("error", "Por favor completa todos los campos");
       return;
     }
 
     setIsSubmitting(true);
-    setError(null);
 
     try {
       let deviceId = localStorage.getItem("device_id");
@@ -79,7 +79,7 @@ export default function TruckSightingModal({ isOpen, onClose }) {
       }
 
       await reportTruckSighting(buildTruckSightingPayload(formData, deviceId));
-      alert("Reporte enviado correctamente");
+      notify("success", "Reporte enviado correctamente");
       setFormData({
         colony: "",
         day: "",
@@ -87,7 +87,7 @@ export default function TruckSightingModal({ isOpen, onClose }) {
       });
       onClose();
     } catch (err) {
-      setError(err.message || "Error al enviar el reporte. Por favor intenta nuevamente.");
+      notify("error", err.message || "Error al enviar el reporte. Por favor intenta nuevamente.");
     } finally {
       setIsSubmitting(false);
     }
@@ -99,7 +99,6 @@ export default function TruckSightingModal({ isOpen, onClose }) {
       day: "",
       time_range: "",
     });
-    setError(null);
     onClose();
   };
 
@@ -235,12 +234,6 @@ export default function TruckSightingModal({ isOpen, onClose }) {
               ))}
             </select>
           </div>
-
-          {error && (
-            <div className="bg-red-50 border border-red-200 rounded-lg p-3">
-              <p className="text-sm text-red-600">{error}</p>
-            </div>
-          )}
 
           {!isTruckSightingComplete(formData) && (
             <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-2">

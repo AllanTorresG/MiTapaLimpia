@@ -12,7 +12,7 @@ import TruckSightingModal from "./components/TruckSightingModal.jsx";
 import NearbyContainers from "./components/NearbyContainers.jsx";
 import LoadingOverlay from "./components/LoadingOverlay.jsx";
 import HeaderTitle from "./components/HeaderTitle.jsx";
-import SeoContent from "./components/SeoContent.jsx";
+import AboutModal from "./components/AboutModal.jsx";
 import {
   getNearbyContainers,
   getTrashContainers,
@@ -36,6 +36,7 @@ function App() {
     () => localStorage.getItem("mitapalimpia_disclaimer_never_show") !== "true",
   );
   const [showSightingModal, setShowSightingModal] = useState(false);
+  const [showAbout, setShowAbout] = useState(false);
   const [containers, setContainers] = useState([]);
   const [containersLoading, setContainersLoading] = useState(true);
   const [nearbyContainers, setNearbyContainers] = useState([]);
@@ -270,15 +271,37 @@ function App() {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 lg:py-4">
           <div className="flex items-center justify-between gap-2 sm:gap-4">
-            <div className="flex items-center">
+            <div className="flex flex-col items-start gap-0.5">
               <img
                 src="./img/logo_large.png"
                 alt="MiTapaLimpia — contenedores de basura en Tapachula"
-                className="h-9 sm:h-14 lg:h-20 w-auto"
+                className="h-8 sm:h-11 lg:h-14 w-auto"
               />
               <HeaderTitle />
             </div>
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2 sm:gap-3">
+              <button
+                type="button"
+                onClick={() => setShowAbout(true)}
+                aria-label="Acerca de MiTapaLimpia"
+                className="flex h-11 min-w-11 items-center justify-center gap-2 rounded-full border border-emerald-200 bg-white px-3 text-sm font-medium text-emerald-800 shadow-sm transition-colors hover:bg-emerald-50"
+              >
+                <svg
+                  className="h-5 w-5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth={2}
+                    d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                  />
+                </svg>
+                <span className="hidden sm:inline">Acerca de</span>
+              </button>
               <FilterButtons
                 selectedFilter={selectedFilter}
                 onFilterSelect={handleFilterSelect}
@@ -433,7 +456,10 @@ function App() {
         </div>
       </main>
       </div>
-      <SeoContent />
+      <AboutModal
+        isOpen={showAbout}
+        onClose={() => setShowAbout(false)}
+      />
       <AddLocationModal
         isOpen={showAddModal}
         onClose={handleCloseAddModal}
