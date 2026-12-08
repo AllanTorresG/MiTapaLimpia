@@ -9,6 +9,7 @@ from .models import (
     ContainerDamage,
     ContainerReport,
     ContainerVerification,
+    Neighbourhoods,
     TrashDeposits,
 )
 
@@ -277,6 +278,50 @@ class ReportContainerDamageTests(TestCase):
         self.assertEqual(response.status_code, status.HTTP_409_CONFLICT)
         self.assertEqual(
             ContainerDamage.objects.filter(container=self.container).count(), 1
+        )
+
+
+class SerializerAllowlistTests(TestCase):
+    def setUp(self):
+        cache.clear()
+        self.client = APIClient()
+
+    def test_trash_deposits_payload_exposes_only_the_allowlist(self):
+        TrashDeposits.objects.create(
+            latitude="14.906464",
+            longitude="-92.263425",
+            title="Contenedor allowlist",
+            description="Calle allowlist",
+        )
+
+        response = self.client.get("/api/trash-deposits")
+
+        self.assertEqual(response.status_code, status.HTTP_200_OK)
+        self.assertEqual(
+            set(response.data[0].keys()),
+            {
+                "id",
+                "latitude",
+                "longitude",
+                "title",
+                "status",
+                "deposit_T",
+                "description",
+                "is_verified",
+                "is_active",
+                "created_at",
+            },
+        )
+
+    def test_neighbourhoods_payload_exposes_only_the_allowlist(self):
+        Neighbourhoods.objects.create(zip_code="30700", neighbourhood="Centro")
+
+        response = self.client.get("/api/neighbourhoods")
+
+        self.assertEqual(response.status_code, status.HTTP_200_OK)
+        self.assertEqual(
+            set(response.data[0].keys()),
+            {"id", "zip_code", "neighbourhood"},
         )
 
 

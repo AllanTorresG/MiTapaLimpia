@@ -5,12 +5,23 @@ class TrashDepositsSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = TrashDeposits
-        fields = '__all__'
+        fields = [
+            'id',
+            'latitude',
+            'longitude',
+            'title',
+            'status',
+            'deposit_T',
+            'description',
+            'is_verified',
+            'is_active',
+            'created_at',
+        ]
 
 class NeighbourhoodsSerializer(serializers.ModelSerializer):
     class Meta:
         model =  Neighbourhoods
-        fields = '__all__'
+        fields = ['id', 'zip_code', 'neighbourhood']
 
 class FeedbackSerializer(serializers.ModelSerializer):
     message = serializers.CharField(min_length = 10, max_length = 2000)
