@@ -49,7 +49,7 @@ export default function AboutModal({ isOpen, onClose, onOpenFeedback }) {
           </button>
 
           <a
-            href="https://www.facebook.com/share/1APhpEi7Pu/"
+            href="https://www.facebook.com/Nutrix.Devs"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-6 flex items-center justify-center gap-2 opacity-50 transition-opacity hover:opacity-90"
