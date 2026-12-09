@@ -47,6 +47,22 @@ export default function AboutModal({ isOpen, onClose, onOpenFeedback }) {
           >
             ¿Encontraste un error o tienes una sugerencia? Reportarlo
           </button>
+
+          <a
+            href="https://www.facebook.com/share/1APhpEi7Pu/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 flex items-center justify-center gap-2 opacity-50 transition-opacity hover:opacity-90"
+          >
+            <img
+              src="/img/nutrix_isotype.png"
+              alt="Nutrix Software Labs"
+              className="h-7 w-7 rounded-md"
+            />
+            <span className="text-xs text-gray-500">
+              Desarrollado por Nutrix | Software Labs
+            </span>
+          </a>
         </div>
       </div>
     </div>
